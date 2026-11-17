@@ -3,11 +3,10 @@
 
 Select one matching label of the highest importance and include it in PR title:
 
-- [ ] 🟢 config – only config / CI changes
-- [ ] 🟡 refactor – structural, no logic changes
-- [ ] 🟠 logic – business logic changed
-- [ ] 🔴 security – auth/permissions/security-critical
-- [ ] 🔴 bug – urgent fix
+- [ ] 🟢 <issue-id> only config / CI changes
+- [ ] 🟡 <issue-id> structural, no logic changes
+- [ ] 🟠 <issue-id> business logic changed
+- [ ] 🔴 <issue-id> auth/permissions/security-critical/urgent fix
 
 ## Dependencies
 
