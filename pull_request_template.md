@@ -8,11 +8,11 @@ Pick the emoji of the highest importance. It sets the version bump on merge.
 - 🔴 auth/permissions/security-critical/urgent fix
 
 Start the branch name with the ticket key too, for example "DEV-1234-login-form".
--->
+
 
 ## Deployment
 
-<!--
+
 Fill this in when this PR needs another open PR to go live. One line per PR, in exactly this form:
 
 Deploy after: <repo>#<number>
