@@ -1,17 +1,24 @@
 <!--
-## Labels
+Title: <emoji> <ticket key> <summary>, for example "🟠 DEV-1234 Add a login form".
+Pick the emoji of the highest importance. It sets the version bump on merge.
 
-Select one matching label of the highest importance and include it in PR title:
+- 🟢 only config / CI changes
+- 🟡 structural, no logic changes
+- 🟠 business logic changed
+- 🔴 auth/permissions/security-critical/urgent fix
 
-- [ ] 🟢 <issue-id> only config / CI changes
-- [ ] 🟡 <issue-id> structural, no logic changes
-- [ ] 🟠 <issue-id> business logic changed
-- [ ] 🔴 <issue-id> auth/permissions/security-critical/urgent fix
+Start the branch name with the ticket key too, for example "DEV-1234-login-form".
+-->
 
-## Dependencies
+## Deployment
 
-If there are multiple PRs across repos that belong to the same topic, please mention it here, for example:
+<!--
+Fill this in when this PR needs another open PR to go live. One line per PR, in exactly this form:
 
-- depends \<service-name>
-- depends \<service-name-2>
+Deploy after: <repo>#<number>
+Deploy with: <repo>#<number>
+
+"after": the other PR goes live first. "with": both go live together.
+Name the PR as <repo>#<number>, as #<number> in the same repo, or by its URL.
+A PR based on another PR's branch needs no line. Leave the section empty when nothing applies.
 -->
