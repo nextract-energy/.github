@@ -10,6 +10,15 @@ Pick the emoji of the highest importance. It sets the version bump on merge.
 Start the branch name with the ticket key too, for example "DEV-1234-login-form".
 
 
+## Verification
+
+
+List the tests you ran and what you checked by hand, each with its result.
+If the change affects runtime behavior across services or what Coloplan shows, check it in the local stack (data-butler `local-stack/`). Name the scenario and the evidence, such as the spec result, a screenshot path, or a log or database check.
+If you did not use the local stack, say why, for example "docs only" or "Docker not available".
+Never paste keys, tokens, or saved browser state.
+
+
 ## Deployment
 
 
